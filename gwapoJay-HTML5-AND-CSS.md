@@ -60,8 +60,11 @@ Delete HTML Elements
 
 <h2>
 Change the Color of Text 
-<p class="wrappable">
-
+<p class="wrappable">Now let's change the color of some of our text.</p><p class="wrappable">We can do this by changing the <code>style</code> of your <code>h2</code> element.</p><p class="wrappable">The style that is responsible for the color of an element's text is the "color" style.</p><p class="wrappable">Here's how you would set your <code>h2</code> element's text color to blue:</p><p class="wrappable"><code>&lt;h2 style="color: blue"&gt;CatPhotoApp&lt;/h2&gt;</code></p><p class="wrappable">Change your <code>h2</code> element's style so that its text color is red.</p>
+<p>Answer</p>
+<h2 style = "color: red">CatPhotoApp</h2>
+<p><code>&lt;h2 style = "color: red"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 
 <h2>
