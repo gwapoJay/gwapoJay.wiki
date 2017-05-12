@@ -1,2 +1,2 @@
 Welcome to the gwapoJay wiki!
-FreeCamp
+<p><code>&lt;p&gt;My first HTML paragraph.&lt;/p&gt;</code></p>
