@@ -41,7 +41,7 @@ Comment out HTML
 <p>Answer</p>
 <p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;--></code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;!--&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
+<p><code>&lt;!--&lt;p&gt;Hello Paragraph&lt;/p&gt;--></code></p>
 
 <h2>
 Fill in the Blank with Placeholder Text
@@ -49,6 +49,6 @@ Fill in the Blank with Placeholder Text
 <p>Answer</p>
 <p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;--></code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;!--&lt;p&gt;Hello Paragraph&lt;/p&gt;--></code></p>
+<p><code>&lt;!--&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;--></code></p>
 
 
