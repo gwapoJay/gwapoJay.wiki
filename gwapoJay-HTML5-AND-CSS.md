@@ -37,11 +37,11 @@ Uncomment HTML
 
 <h2>
 Comment out HTML
-Remember that in order to start a comment, you need to use <code>&lt;!--</code> and to end a comment, you need to use <code>--&gt;</code></p><p class="wrappable">Here you'll need to end the comment before your <code>h2</code> element begins.</p><p class="wrappable">Comment out your <code>h1</code> element and your <code>p</code> element, but leave your <code>h2</code> element uncommented.</p>
+<p class="wrappable">Remember that in order to start a comment, you need to use <code>&lt;!--</code> and to end a comment, you need to use <code>--&gt;</code></p><p class="wrappable">Here you'll need to end the comment before your <code>h2</code> element begins.</p><p class="wrappable">Comment out your <code>h1</code> element and your <code>p</code> element, but leave your <code>h2</code> element uncommented.</p>
 <p>Answer</p>
-<p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
+<p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;--></code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;</code></p>
+<p><code>&lt;!--&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
 
 
 
