@@ -10,6 +10,8 @@ Headline with the h2 Element
 This element tells the browser about the structure of your website. <code>h1</code> elements are often used for main headings, while <code>h2</code> elements are generally used for subheadings. There are also <code>h3</code>, <code>h4</code>, <code>h5</code> and <code>h6</code> elements to indicate different and new sections.
 <p class="wrappable">Add an <code>h2</code> tag that says "CatPhotoApp" to create a second HTML <code>element</code> below your "Hello World" <code>h1</code> element.</p>
 
+<div class="challenge-instructions"><p class="wrappable">Over the next few challenges, we'll build an HTML5 app that will look something like this:</p><p class="wrappable"><a href="//i.imgur.com/jOc1JF1.png" data-lightbox="img-enlarge"><img class="img-responsive" src="//i.imgur.com/jOc1JF1.png" title="Click to enlarge" alt="A screen shot of our finished Cat Photo App"></a></p><p class="wrappable">The <code>h2</code> element you enter will create an <code>h2</code> element on the website.</p><p class="wrappable">This element tells the browser about the structure of your website. <code>h1</code> elements are often used for main headings, while <code>h2</code> elements are generally used for subheadings. There are also <code>h3</code>, <code>h4</code>, <code>h5</code> and <code>h6</code> elements to indicate different and new sections.</p><p class="wrappable">Add an <code>h2</code> tag that says "CatPhotoApp" to create a second HTML <code>element</code> below your "Hello World" <code>h1</code> element.</p><div class="negative-bottom-margin-30"></div></div>
+
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
 
