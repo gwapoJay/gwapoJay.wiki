@@ -31,3 +31,16 @@ Uncomment HTML
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;</code></p>
 
+<h2>
+Uncomment HTML
+<p class="wrappable">Commenting is a way that you can leave comments within your code without affecting the code itself.</p><p class="wrappable">Commenting is also a convenient way to make code inactive without having to delete it entirely.</p><p class="wrappable">You can start a comment with <code>&lt;!--</code> and end a comment with <code>--&gt;</code></p><p class="wrappable">Uncomment your <code>h1</code>, <code>h2</code> and <code>p</code> elements.</p>
+<p>Answer</p>
+
+
+<p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
+<p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
+
+
+
+
