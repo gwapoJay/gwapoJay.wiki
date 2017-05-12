@@ -21,7 +21,7 @@ Inform with the Paragraph Element
 <p>Answer</p>
 <p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;</code></p>
+<p><code>&lt;p&gt;Hello Paragraph&lt;/p&gt;</code></p>
 
 <h2>
 Uncomment HTML
@@ -29,11 +29,11 @@ Uncomment HTML
 <p>Answer</p><p>From</p>
 <p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
+<p><code>&lt;p&gt;Hello Paragraph&lt;/p&gt;--></code></p>
 <p>To</p>
 <p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;</code></p>
+<p><code>&lt;p&gt;Hello Paragraph&lt;/p&gt;</code></p>
 
 <h2>
 Comment out HTML
