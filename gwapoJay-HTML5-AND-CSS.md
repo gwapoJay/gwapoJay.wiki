@@ -16,9 +16,11 @@ This element tells the browser about the structure of your website. <code>h1</co
 
 
 <h2>
-<a id="user-content-inform-with-the-paragraph-element" class="anchor" href="#inform-with-the-paragraph-element" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewbox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Inform with the Paragraph Element</h2>
-<p><code>p</code> elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".</p>
-<p>You can create a p element like so: <code>&lt;p&gt;I'm a p tag!&lt;/p&gt;</code>.</p>
-<div class="highlight highlight-text-html-basic"><pre>&lt;<span class="pl-ent">h1</span>&gt;Hello World&lt;/<span class="pl-ent">h1</span>&gt;
-&lt;<span class="pl-ent">h2</span>&gt;CatPhotoApp&lt;/<span class="pl-ent">h2</span>&gt;
-&lt;<span class="pl-ent">p</span>&gt;Hello Paragraph&lt;/<span class="pl-ent">p</span>&gt;</pre></div>
+Inform with the Paragraph Element 
+<code>p</code> elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".</p><p class="wrappable">You can create a <code>p</code> element like this:</p><p class="wrappable"><code>&lt;p&gt;I'm a p tag!&lt;/p&gt;</code></p><p class="wrappable">Create a <code>p</code> element below your <code>h2</code> element, and give it the text "Hello Paragraph".</p>
+<p>Answer</p>
+<p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
+<p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;</code></p>
+
+
