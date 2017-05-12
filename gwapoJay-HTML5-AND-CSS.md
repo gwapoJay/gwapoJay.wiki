@@ -62,16 +62,14 @@ Delete HTML Elements
 Change the Color of Text 
 <p class="wrappable">Now let's change the color of some of our text.</p><p class="wrappable">We can do this by changing the <code>style</code> of your <code>h2</code> element.</p><p class="wrappable">The style that is responsible for the color of an element's text is the "color" style.</p><p class="wrappable">Here's how you would set your <code>h2</code> element's text color to blue:</p><p class="wrappable"><code>&lt;h2 style="color: blue"&gt;CatPhotoApp&lt;/h2&gt;</code></p><p class="wrappable">Change your <code>h2</code> element's style so that its text color is red.</p>
 <p>Answer</p>
-<h2 style = "color: red">CatPhotoApp</h2>
 <p><code>&lt;h2 style = "color: red"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 
 <h2>
-JayJay 
-<p class="wrappable">
-
-
+Use CSS Selectors to Style Elements 
+<p class="wrappable"><div class="challenge-instructions"><p class="wrappable">With CSS, there are hundreds of CSS <code>properties</code> that you can use to change the way an element looks on your page.</p><p class="wrappable">When you entered <code>&lt;h2 style="color: red"&gt;CatPhotoApp&lt;/h2&gt;</code>, you were giving that individual <code>h2</code> element an <code>inline style</code>.</p><p class="wrappable">That's one way to add style to an element, but a better way is by using <code>CSS</code>, which stands for <code>Cascading Style Sheets</code>.</p><p class="wrappable">At the top of your code, create a <code>style</code> element like this:</p><blockquote>&lt;style&gt;<br>&lt;/style&gt;</blockquote><p class="wrappable">Inside that style element, you can create a <code>CSS selector</code> for all <code>h2</code> elements. For example, if you wanted all <code>h2</code> elements to be red, your style element would look like this:</p><blockquote>&lt;style&gt;<br>&nbsp;&nbsp;h2 {color: red;}<br>&lt;/style&gt;</blockquote><p class="wrappable">Note that it's important to have both opening and closing curly braces (<code>{</code> and <code>}</code>) around each element's style. You also need to make sure your element's style is between the opening and closing style tags. Finally, be sure to add the semicolon to the end of each of your element's styles.</p><p class="wrappable">Delete your <code>h2</code> element's style attribute and instead create a CSS <code>style</code> element. Add the necessary CSS to turn all <code>h2</code> elements blue.</p><div class="negative-bottom-margin-30"></div></div>
+<p>Answer</p>
 
 
 <h2>
