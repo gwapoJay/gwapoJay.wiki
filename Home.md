@@ -1,2 +1,2 @@
 Welcome to the gwapoJay wiki!
-<p><h1>hello world</h1></p>
+<p><code>&lt;p&gt;My first HTML paragraph.&lt;/p&gt;</code></p>
