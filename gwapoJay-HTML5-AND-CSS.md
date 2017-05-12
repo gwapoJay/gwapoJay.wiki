@@ -44,7 +44,7 @@ Comment out HTML
 <p><code>&lt;!--&lt;p&gt;Hello Paragraph&lt;/p&gt;--></code></p>
 
 <h2>
-Fill in the Blank with Placeholder Text
+<p class="wrappable">Fill in the Blank with Placeholder Text
 <div class="challenge-instructions"><p class="wrappable">Web developers traditionally use <code>lorem ipsum text</code> as placeholder text. The 'lorem ipsum' text is randomly scraped from a famous passage by Cicero of Ancient Rome.</p><p class="wrappable">Lorem ipsum text has been used as placeholder text by typesetters since the 16th century, and this tradition continues on the web.</p><p class="wrappable">Well, 5 centuries is long enough. Since we're building a CatPhotoApp, let's use something called <code>kitty ipsum text</code>.</p><p class="wrappable">Replace the text inside your <code>p</code> element with the first few words of this kitty ipsum text: <code>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</code></p><div class="negative-bottom-margin-30"></div></div>
 <p>Answer</p>
 <p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;--></code></p>
