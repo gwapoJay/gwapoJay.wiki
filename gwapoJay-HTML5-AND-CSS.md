@@ -51,4 +51,6 @@ Fill in the Blank with Placeholder Text
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
-
+<h2>
+Delete HTML Elements
+<p class="wrappable">Our phone doesn't have much vertical space.</p><p class="wrappable">Let's remove the unnecessary elements so we can start building our CatPhotoApp.</p><p class="wrappable">Delete your <code>h1</code> element so we can simplify our view.</p><p>Answer</p>
