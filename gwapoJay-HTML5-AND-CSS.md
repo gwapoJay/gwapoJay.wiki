@@ -57,3 +57,107 @@ Delete HTML Elements
 <p>Answer</p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+
+<h2>
+Change the Color of Text 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>
+JayJay 
+<p class="wrappable">
+
