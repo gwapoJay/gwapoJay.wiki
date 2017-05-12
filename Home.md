@@ -7,11 +7,8 @@ Say Hello to HTML Elements
 <h2>
 Headline with the h2 Element
 <p class="wrappable">The <code>h2</code> element you enter will create an <code>h2</code> element on the website.</p>
-
-
-
-
-
+This element tells the browser about the structure of your website. <code>h1</code> elements are often used for main headings, while <code>h2</code> elements are generally used for subheadings. There are also <code>h3</code>, <code>h4</code>, <code>h5</code> and <code>h6</code> elements to indicate different and new sections.
+<p class="wrappable">Add an <code>h2</code> tag that says "CatPhotoApp" to create a second HTML <code>element</code> below your "Hello World" <code>h1</code> element.</p>
 
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
