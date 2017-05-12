@@ -37,9 +37,9 @@ Uncomment HTML
 <p>Answer</p>
 
 
-<p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
+<p><code>&lt;!--&lt;h1&gt;Hello World&lt;/h1&gt;--></code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
+<p><code>&lt;!--&lt;h2&gt;Hello Paragraph&lt;/h2&gt;--></code></p>
 
 
 
