@@ -17,7 +17,7 @@ This element tells the browser about the structure of your website. <code>h1</co
 
 <h2>
 Inform with the Paragraph Element 
-<code>p</code> elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".</p><p class="wrappable">You can create a <code>p</code> element like this:</p><p class="wrappable"><code>&lt;p&gt;I'm a p tag!&lt;/p&gt;</code></p><p class="wrappable">Create a <code>p</code> element below your <code>h2</code> element, and give it the text "Hello Paragraph".</p>
+<p class="wrappable"><code>p</code> elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".</p><p class="wrappable">You can create a <code>p</code> element like this:</p><p class="wrappable"><code>&lt;p&gt;I'm a p tag!&lt;/p&gt;</code></p><p class="wrappable">Create a <code>p</code> element below your <code>h2</code> element, and give it the text "Hello Paragraph".</p>
 <p>Answer</p>
 <p><code>&lt;h1&gt;Hello World&lt;/h1&gt;</code></p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
