@@ -7,7 +7,6 @@ Say Hello to HTML Elements
 <h2>
 Headline with the h2 Element
 <p class="wrappable">The <code>h2</code> element you enter will create an <code>h2</code> element on the website.</p>
-<p class="wrappable">The h2 element you enter will create an h2 element on the website..</p>
 
 
 
