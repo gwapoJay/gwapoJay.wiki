@@ -1,4 +1,4 @@
-<h2>
+<h2>1.
 Say Hello to HTML Elements
 <p class="wrappable">Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.</p>
 <p class="wrappable">Each challenge has tests that you can run at any time by clicking the "Run tests" button. Once you get all tests passing, you can advance to the next challenge.</p><p class="wrappable">To pass the test on this challenge, change your <code>h1</code> element's text to say "Hello World" instead of "Hello". Then click the "Run tests" button.</p>
