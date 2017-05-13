@@ -5,7 +5,7 @@ Say Hello to HTML Elements
 <p>Answer</p>
 <p><code>&lt;h&gt;Hello World.&lt;/h&gt;</code></p>
 
-<h2>
+<h2>2.
 Headline with the h2 Element
 <p class="wrappable">The <code>h2</code> element you enter will create an <code>h2</code> element on the website.</p>
 This element tells the browser about the structure of your website. <code>h1</code> elements are often used for main headings, while <code>h2</code> elements are generally used for subheadings. There are also <code>h3</code>, <code>h4</code>, <code>h5</code> and <code>h6</code> elements to indicate different and new sections.
@@ -15,7 +15,7 @@ This element tells the browser about the structure of your website. <code>h1</co
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 
 
-<h2>
+<h2>3.
 Inform with the Paragraph Element 
 <p class="wrappable"><code>p</code> elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".</p><p class="wrappable">You can create a <code>p</code> element like this:</p><p class="wrappable"><code>&lt;p&gt;I'm a p tag!&lt;/p&gt;</code></p><p class="wrappable">Create a <code>p</code> element below your <code>h2</code> element, and give it the text "Hello Paragraph".</p>
 <p>Answer</p>
@@ -23,7 +23,7 @@ Inform with the Paragraph Element
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Hello Paragraph&lt;/p&gt;</code></p>
 
-<h2>
+<h2>4.
 Uncomment HTML
 <p class="wrappable">Commenting is a way that you can leave comments within your code without affecting the code itself.</p><p class="wrappable">Commenting is also a convenient way to make code inactive without having to delete it entirely.</p><p class="wrappable">You can start a comment with <code>&lt;!--</code> and end a comment with <code>--&gt;</code></p><p class="wrappable">Uncomment your <code>h1</code>, <code>h2</code> and <code>p</code> elements.</p>
 <p>Answer</p><p>From</p>
@@ -35,7 +35,7 @@ Uncomment HTML
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Hello Paragraph&lt;/p&gt;</code></p>
 
-<h2>
+<h2>5.
 Comment out HTML
 <p class="wrappable">Remember that in order to start a comment, you need to use <code>&lt;!--</code> and to end a comment, you need to use <code>--&gt;</code></p><p class="wrappable">Here you'll need to end the comment before your <code>h2</code> element begins.</p><p class="wrappable">Comment out your <code>h1</code> element and your <code>p</code> element, but leave your <code>h2</code> element uncommented.</p>
 <p>Answer</p>
@@ -43,7 +43,7 @@ Comment out HTML
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;!--&lt;p&gt;Hello Paragraph&lt;/p&gt;--></code></p>
 
-<h2>
+<h2>6.
 Fill in the Blank with Placeholder Text
 <p class="wrappable"><div class="challenge-instructions"><p class="wrappable">Web developers traditionally use <code>lorem ipsum text</code> as placeholder text. The 'lorem ipsum' text is randomly scraped from a famous passage by Cicero of Ancient Rome.</p><p class="wrappable">Lorem ipsum text has been used as placeholder text by typesetters since the 16th century, and this tradition continues on the web.</p><p class="wrappable">Well, 5 centuries is long enough. Since we're building a CatPhotoApp, let's use something called <code>kitty ipsum text</code>.</p><p class="wrappable">Replace the text inside your <code>p</code> element with the first few words of this kitty ipsum text: <code>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</code></p><div class="negative-bottom-margin-30"></div></div>
 <p>Answer</p>
@@ -51,14 +51,14 @@ Fill in the Blank with Placeholder Text
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
-<h2>
+<h2>7.
 Delete HTML Elements
 <p class="wrappable">Our phone doesn't have much vertical space.</p><p class="wrappable">Let's remove the unnecessary elements so we can start building our CatPhotoApp.</p><p class="wrappable">Delete your <code>h1</code> element so we can simplify our view.</p>
 <p>Answer</p>
 <p><code>&lt;h2&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
-<h2>
+<h2>8.
 Change the Color of Text 
 <p class="wrappable">Now let's change the color of some of our text.</p><p class="wrappable">We can do this by changing the <code>style</code> of your <code>h2</code> element.</p><p class="wrappable">The style that is responsible for the color of an element's text is the "color" style.</p><p class="wrappable">Here's how you would set your <code>h2</code> element's text color to blue:</p><p class="wrappable"><code>&lt;h2 style="color: blue"&gt;CatPhotoApp&lt;/h2&gt;</code></p><p class="wrappable">Change your <code>h2</code> element's style so that its text color is red.</p>
 <p>Answer</p>
@@ -66,7 +66,7 @@ Change the Color of Text
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 
-<h2>
+<h2>9.
 Use CSS Selectors to Style Elements 
 <p class="wrappable"><div class="challenge-instructions"><p class="wrappable">With CSS, there are hundreds of CSS <code>properties</code> that you can use to change the way an element looks on your page.</p><p class="wrappable">When you entered <code>&lt;h2 style="color: red"&gt;CatPhotoApp&lt;/h2&gt;</code>, you were giving that individual <code>h2</code> element an <code>inline style</code>.</p><p class="wrappable">That's one way to add style to an element, but a better way is by using <code>CSS</code>, which stands for <code>Cascading Style Sheets</code>.</p><p class="wrappable">At the top of your code, create a <code>style</code> element like this:</p><blockquote>&lt;style&gt;<br>&lt;/style&gt;</blockquote><p class="wrappable">Inside that style element, you can create a <code>CSS selector</code> for all <code>h2</code> elements. For example, if you wanted all <code>h2</code> elements to be red, your style element would look like this:</p><blockquote>&lt;style&gt;<br>&nbsp;&nbsp;h2 {color: red;}<br>&lt;/style&gt;</blockquote><p class="wrappable">Note that it's important to have both opening and closing curly braces (<code>{</code> and <code>}</code>) around each element's style. You also need to make sure your element's style is between the opening and closing style tags. Finally, be sure to add the semicolon to the end of each of your element's styles.</p><p class="wrappable">Delete your <code>h2</code> element's style attribute and instead create a CSS <code>style</code> element. Add the necessary CSS to turn all <code>h2</code> elements blue.</p><div class="negative-bottom-margin-30"></div></div>
 <p>Answer</p>
@@ -74,29 +74,13 @@ Use CSS Selectors to Style Elements
 <p><code>&lt;h2&gt;this is new to me&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
-<h2>
+<h2>10.
 JayJay 
 <p class="wrappable">
 
 
 
-<h2>
-JayJay 
-<p class="wrappable">
-<h2>
-JayJay 
-<p class="wrappable">
-
-
-
-
-<h2>
-JayJay 
-<p class="wrappable">
-
-
-
-<h2>
+<h2>11.
 JayJay 
 <p class="wrappable">
 <h2>
@@ -106,29 +90,13 @@ JayJay
 
 
 
-<h2>
+<h2>12.
 JayJay 
 <p class="wrappable">
 
 
 
-<h2>
-JayJay 
-<p class="wrappable">
-<h2>
-JayJay 
-<p class="wrappable">
-
-
-
-
-<h2>
-JayJay 
-<p class="wrappable">
-
-
-
-<h2>
+<h2>13.
 JayJay 
 <p class="wrappable">
 <h2>
@@ -138,29 +106,174 @@ JayJay
 
 
 
+<h2>14.
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>15.
+JayJay 
+<p class="wrappable">
 <h2>
 JayJay 
 <p class="wrappable">
 
 
 
-<h2>
-JayJay 
-<p class="wrappable">
-<h2>
-JayJay 
-<p class="wrappable">
 
-
-
-
-<h2>
+<h2>16.
 JayJay 
 <p class="wrappable">
 
 
 
-<h2>
+<h2>17.
+JayJay 
+<p class="wrappable">
+
+<h2>18.
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>19.
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>20.
+JayJay 
+<p class="wrappable">
+<h2>21.
+JayJay 
+<p class="wrappable">
+
+
+
+
+<h2>22.
+JayJay 
+<p class="wrappable">
+
+
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
+JayJay 
+<p class="wrappable">
+
+<h2>23.
 JayJay 
 <p class="wrappable">
 
