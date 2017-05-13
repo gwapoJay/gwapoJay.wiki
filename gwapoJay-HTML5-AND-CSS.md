@@ -196,13 +196,23 @@ h2{font-family: Lobster; Monospace;}
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 <p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
-
-
 <h2>19.
-JayJay 
-<p class="wrappable">
-
+Add Rounded Corners with a Border Radius 
+<p class="wrappable">Your cat photo currently has sharp corners. We can round out those corners with a CSS property called <code>border-radius</code>.</p><p class="wrappable">You can specify a <code>border-radius</code> with pixels. Give your cat photo a <code>border-radius</code> of <code>10px</code>.</p><p class="wrappable">Note: this waypoint allows for multiple possible solutions. For example, you may add <code>border-radius</code> to either the <code>.thick-green-border</code> class or <code>.smaller-image</code> class.</p>
 <p>Answer</p>
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace;}
+h2{font-family: Lobster; Monospace;}
+.smaller-image{width: 100px;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 10px;}
+&lt;/style&gt;</code></p>
+<p><code>&lt;img class=".thick-green-border smaller-image" src="https://bit.ly/fcc-relaxing-cat" alt="Pretty Kitty."&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+
 
 
 <h2>20.
