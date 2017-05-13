@@ -136,7 +136,7 @@ h2{font-family: Lobster;}
 Specify How Fonts Should Degrade 
 <p class="wrappable">There are several default fonts that are available in all browsers. These include <code>Monospace</code>, <code>Serif</code> and <code>Sans-Serif</code></p><p class="wrappable">When one font isn't available, you can tell the browser to "degrade" to another font.</p><p class="wrappable">For example, if you wanted an element to use the <code>Helvetica</code> font, but also degrade to the <code>Sans-Serif</code> font when <code>Helvetica</code> wasn't available, you could use this CSS style:</p><blockquote>p {<br>&nbsp;&nbsp;font-family: Helvetica, Sans-Serif;<br>}</blockquote><p class="wrappable">Now comment out your call to Google Fonts, so that the <code>Lobster</code> font isn't available. Notice how it degrades to the <code>Monospace</code> font.</p>
 <p>Answer</p>
-<p class="wrappable"><code>&lt;!--&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;--&gt;</code></p>
+<p>Comment Out the following link</p><p class="wrappable"><code>&lt;!--&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;--&gt;</code></p>
 <p><code>&lt;style&gt; 
 .red-text {color: red;}
 p{font-size: 16px; font-family: Monospace;}
