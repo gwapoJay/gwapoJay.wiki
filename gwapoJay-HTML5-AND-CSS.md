@@ -72,7 +72,7 @@ Use CSS Selectors to Style Elements
 <p>Answer</p>
 <p><code>&lt;style&gt; h2 {color: blue;}&lt;/style&gt;</code></p>
 <p><code>&lt;h2&gt;this is new to me&lt;/h2&gt;</code></p>
-
+<p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 <h2>
 JayJay 
