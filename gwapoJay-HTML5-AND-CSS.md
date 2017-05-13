@@ -82,19 +82,13 @@ Use a CSS Class to Style an Element
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
-
- 
-
-
-
-
-
-
-
 <h2>11.
-JayJay 
-<p class="wrappable">
+Style Multiple Elements with a CSS Class 
+<p class="wrappable">Remember that you can attach classes to HTML elements by using <code>class="your-class-here"</code> within the relevant element's opening tag.</p><p class="wrappable">Remember that CSS class selectors require a period at the beginning like this:</p><blockquote>.blue-text {<br>&nbsp;&nbsp;color: blue;<br>}</blockquote><p class="wrappable">But also remember that class declarations don't use a period, like this:</p><p class="wrappable"><code>&lt;h2 class="blue-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p><p class="wrappable">Apply the <code>red-text</code> class to your <code>h2</code> and <code>p</code> elements.</p><div class="negative-bottom-margin-30"></div></div></div></div>
 <p>Answer</p>
+<p><code>&lt;style&gt; .red-text {color: red;}&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 
 <h2>12.
