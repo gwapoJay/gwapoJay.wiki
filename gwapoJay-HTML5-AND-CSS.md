@@ -75,9 +75,19 @@ Use CSS Selectors to Style Elements
 <p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 
 <h2>10.
-JayJay 
-<p class="wrappable">
+Use a CSS Class to Style an Element
+<p class="wrappable"><div class="challenge-instructions"><p class="wrappable">Classes are reusable styles that can be added to HTML elements.</p><p class="wrappable">Here's an example CSS class declaration:</p><blockquote>&lt;style&gt;<br>&nbsp;&nbsp;.blue-text {<br>&nbsp;&nbsp;&nbsp;&nbsp;color: blue;<br>&nbsp;&nbsp;}<br>&lt;/style&gt;</blockquote><p class="wrappable">You can see that we've created a CSS class called <code>blue-text</code> within the <code>&lt;style&gt;</code> tag.</p><p class="wrappable">You can apply a class to an HTML element like this:</p><p class="wrappable"><code>&lt;h2 class="blue-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p><p class="wrappable">Note that in your CSS <code>style</code> element, classes should start with a period. In your HTML elements' class declarations, classes shouldn't start with a period.</p><p class="wrappable">Inside your <code>style</code> element, change the <code>h2</code> selector to <code>.red-text</code> and update the color's value from <code>blue</code> to <code>red</code>.</p><p class="wrappable">Give your <code>h2</code> element the <code>class</code> attribute with a value of <code>'red-text'</code>.</p><div class="negative-bottom-margin-30"></div></div>
 <p>Answer</p>
+<p><code>&lt;style&gt; .red-text {color: red;}&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+
+
+ 
+
+
+
+
 
 
 
