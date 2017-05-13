@@ -133,7 +133,7 @@ h2{font-family: Lobster;}
 
 
 <h2>15.
-JayJay 
+Specify How Fonts Should Degrade 
 <p class="wrappable">
 
 <p>Answer</p>
