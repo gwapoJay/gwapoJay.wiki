@@ -180,10 +180,21 @@ h2{font-family: Lobster; Monospace;}
 
 
 <h2>18.
-JayJay 
-<p class="wrappable">
-
+Add Borders Around your Elements 
+<p class="wrappable">CSS borders have properties like <code>style</code>, <code>color</code> and <code>width</code></p><p class="wrappable">For example, if we wanted to create a red, 5 pixel border around an HTML element, we could use this class:</p><blockquote>&lt;style&gt;<br>&nbsp;&nbsp;.thin-red-border {<br>&nbsp;&nbsp;&nbsp;&nbsp;border-color: red;<br>&nbsp;&nbsp;&nbsp;&nbsp;border-width: 5px;<br>&nbsp;&nbsp;&nbsp;&nbsp;border-style: solid;<br>&nbsp;&nbsp;}<br>&lt;/style&gt;</blockquote><p class="wrappable">Create a class called <code>thick-green-border</code> that puts a 10-pixel-wide green border with a style of <code>solid</code> around an HTML element, and apply that class to your cat photo.</p><p class="wrappable">Remember that you can apply multiple classes to an element by separating each class with a space within its <code>class</code> attribute. For example:</p><p class="wrappable"><code>&lt;img class="class1 class2"&gt;</code>
 <p>Answer</p>
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace;}
+h2{font-family: Lobster; Monospace;}
+.smaller-image{width: 100px;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid;}
+&lt;/style&gt;</code></p>
+<p><code>&lt;img class=".thick-green-border smaller-image" src="https://bit.ly/fcc-relaxing-cat" alt="Pretty Kitty."&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 
