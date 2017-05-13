@@ -92,10 +92,16 @@ Style Multiple Elements with a CSS Class
 
 
 <h2>12.
-JayJay 
-<p class="wrappable">
-
+Change the Font Size of an Element
+<p class="wrappable">Font size is controlled by the <code>font-size</code> CSS property, like this:</p><blockquote>h1 {<br>&nbsp;&nbsp;font-size: 30px;<br>}</blockquote><p class="wrappable">Create a second <code>p</code> element after the existing <code>p</code> element with the following kitty ipsum text: <code>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</code></p><p class="wrappable">Inside the same <code>&lt;style&gt;</code> tag that contains your <code>red-text</code> class, create an entry for <code>p</code> elements and set the <code>font-size</code> to 16 pixels (<code>16px</code>).</p><p class="wrappable"><strong>Note</strong><br>Due to browser implementation differences, you may need to be at 100% zoom to pass the tests on this challenge.</p><p class="wrappable">Also, please do not add a class attribute to your new <code>p</code> element.</p>
 <p>Answer</p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px}
+&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 
