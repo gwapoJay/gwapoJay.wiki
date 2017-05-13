@@ -97,7 +97,7 @@ Change the Font Size of an Element
 <p>Answer</p>
 <p><code>&lt;style&gt; 
 .red-text {color: red;}
-p{font-size: 16px}
+p{font-size: 16px;}
 &lt;/style&gt;</code></p>
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
@@ -106,16 +106,32 @@ p{font-size: 16px}
 
 
 <h2>13.
-JayJay 
-<p class="wrappable">
-
+Set the Font Family of an Element
+<p class="wrappable">You can set an element's font by using the <code>font-family</code> property.</p><p class="wrappable">For example, if you wanted to set your <code>h2</code> element's font to <code>Sans-serif</code>, you would use the following CSS:</p><blockquote>h2 {<br>&nbsp;&nbsp;font-family: Sans-serif;<br>}</blockquote><p class="wrappable">Make all of your <code>p</code> elements use the <code>Monospace</code> font.</p>
 <p>Answer</p>
+
+
 
 <h2>14.
-JayJay 
-<p class="wrappable">
-
+Import a Google Font 
+<p class="wrappable">Now, let's import and apply a Google font (note that if Google is blocked in your country, you will <p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace}
+&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+need to skip this challenge).</p><p class="wrappable">First, you'll need to make a <code>call</code> to Google to grab the <code>Lobster</code> font and load it into your HTML.</p><p class="wrappable">Copy the following code snippet and paste it into the top of your code editor:</p><p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p><p class="wrappable">Now you can set <code>Lobster</code> as a font-family value on your <code>h2</code> element.</p><p class="wrappable">Apply the <code>font-family</code> of <code>Lobster</code> to your <code>h2</code> element.</p>
 <p>Answer</p>
+><p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace}
+h2{font-family: Lobster;}
+&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 <h2>15.
