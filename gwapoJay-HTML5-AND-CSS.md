@@ -73,12 +73,6 @@ Use CSS Selectors to Style Elements
 <p><code>&lt;style&gt; h2 {color: blue;}&lt;/style&gt;</code></p>
 <p><code>&lt;h2&gt;this is new to me&lt;/h2&gt;</code></p>
 
-<style>
-  h2 {color: blue;}
-</style>
-
-
-
 
 <h2>
 JayJay 
