@@ -235,11 +235,27 @@ h2{font-family: Lobster; Monospace;}
 
 
 <h2>21.
-JayJay 
-<p class="wrappable">
-
+Link to External Pages with Anchor Elements 
+<p class="wrappable"><code>a</code> elements, also known as <code>anchor</code> elements, are used to link to content outside of the current page.</p><p class="wrappable">Here's a diagram of an <code>a</code> element. In this case, the <code>a</code> element is used in the middle of a paragraph element, which means the link will appear in the middle of a sentence.</p>
 <p>Answer</p>
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace;}
+h2{font-family: Lobster; Monospace;}
+.smaller-image{width: 100px;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 50%;}
+&lt;/style&gt;</code></p>
 
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+
+<p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
+<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">
+
+<p><code><p>here is a link to <a href="http://freecatphotoapp.com">"cat photos"</a></p></code></p>
+
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 <h2>22.
