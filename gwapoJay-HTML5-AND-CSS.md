@@ -258,9 +258,8 @@ h2{font-family: Lobster; Monospace;}
 
 
 <h2>22.
-JayJay 
-<p class="wrappable">
-
+Nest an Anchor Element within a Paragraph 
+<p class="wrappable">Again, here's a diagram of an <code>a</code> element for your reference:</p><p class="wrappable"><a href="//i.imgur.com/hviuZwe.png" data-lightbox="img-enlarge"><img class="img-responsive" title="Click to enlarge" alt="a diagram of how anchor tags are composed with the same text as on the following line" src="//i.imgur.com/hviuZwe.png"></a></p><p class="wrappable">Here's an example:</p><p class="wrappable"><code>&lt;p&gt;Here's a &lt;a href="https://freecodecamp.com"&gt; link to Free Code Camp&lt;/a&gt; for you to follow.&lt;/p&gt;</code></p><p class="wrappable"><code>Nesting</code> just means putting one element inside of another element.</p><p class="wrappable">Now nest your existing <code>a</code> element within a new <code>p</code> element (just after the existing <code>h2</code> element) so that the surrounding paragraph says "View more cat photos", but where only "cat photos" is a link, and the rest of the text is plain text.</p>
 <p>Answer</p>
 
 
