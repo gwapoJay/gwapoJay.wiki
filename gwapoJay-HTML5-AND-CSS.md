@@ -250,7 +250,6 @@ h2{font-family: Lobster; Monospace;}
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 
 <p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
-<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">
 
 <p><code>&lt;p>here is a link to <a href="http://freecatphotoapp.com">"cat photos"</a></p&gt;</code></p>
 
