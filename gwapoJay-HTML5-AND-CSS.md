@@ -252,7 +252,7 @@ h2{font-family: Lobster; Monospace;}
 <p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
 <img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">
 
-<p><code><p>here is a link to <a href="http://freecatphotoapp.com">"cat photos"</a></p></code></p>
+<p><code>&lt;p>here is a link to <a href="http://freecatphotoapp.com">"cat photos"</a></p&gt;</code></p>
 
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 <p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
