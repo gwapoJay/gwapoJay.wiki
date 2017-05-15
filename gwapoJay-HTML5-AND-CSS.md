@@ -284,7 +284,7 @@ p{font-size: 16px; font-family: Monospace;}
 
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 
-<p><code>&lt;p><a href="http://www.freecatphotoapp.com">cat photos</a> View More </p&gt;</code></p>
+<p><code>&lt;p>&lt;a href="http://www.freecatphotoapp.com"&gt;cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
 
 <p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
 
