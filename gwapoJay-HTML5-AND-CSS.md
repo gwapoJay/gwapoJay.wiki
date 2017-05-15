@@ -246,6 +246,8 @@ p{font-size: 16px; font-family: Monospace;}
 <h2>21.
 Link to External Pages with Anchor Elements 
 <p class="wrappable"><code>a</code> elements, also known as <code>anchor</code> elements, are used to link to content outside of the current page.</p><p class="wrappable">Here's a diagram of an <code>a</code> element. In this case, the <code>a</code> element is used in the middle of a paragraph element, which means the link will appear in the middle of a sentence.</p>
+<p class="wrappable"><code>Here's an example:</p><p class="wrappable"><code>&lt;p&gt;Here's a &lt;a href="http://freecodecamp.com"&gt; link to Free Code Camp&lt;/a&gt; for you to follow.&lt;/p&gt;</code></p><p class="wrappable">Create an <code>a</code> element that links to <code>http://freecatphotoapp.com</code> and has "cat photos" as its <code>anchor text</code>.</p><div class="negative-bottom-margin-30"></div></div></div></div></code></p>
+
 <p>Answer</p>
 <p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
 <p><code>&lt;style&gt; 
