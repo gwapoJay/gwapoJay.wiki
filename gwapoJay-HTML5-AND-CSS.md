@@ -168,16 +168,9 @@ h2{font-family: Lobster; Monospace;}
 <h2>17.
 Size your Images
 <p class="wrappable">CSS has a property called <code>width</code> that controls an element's width. Just like with fonts, we'll use <code>px</code> (pixels) to specify the image's width.</p><p class="wrappable">For example, if we wanted to create a CSS class called <code>larger-image</code> that gave HTML elements a width of 500 pixels, we'd use:</p><blockquote>&lt;style&gt;<br>&nbsp;&nbsp;.larger-image {<br>&nbsp;&nbsp;&nbsp;&nbsp;width: 500px;<br>&nbsp;&nbsp;}<br>&lt;/style&gt;</blockquote><p class="wrappable">Create a class called <code>smaller-image</code> and use it to resize the image so that it's only 100 pixels wide.</p><p class="wrappable"><strong>Note</strong><br>Due to browser implementation differences, you may need to be at 100% zoom to pass the tests on this challenge.</p><p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
-<p><code>&lt;style&gt; 
-.red-text {color: red;}
-p{font-size: 16px; font-family: Monospace;}
-h2{font-family: Lobster; Monospace;}
-&lt;/style&gt;</code></p>
-<p><code>&lt;img src="https://bit.ly/fcc-relaxing-cat" alt="Pretty Kitty."&gt;</code></p>
-<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
-<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
-<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+
 <p>Answer</p>
+
 <p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
 <p><code>&lt;style&gt; 
 .red-text {color: red;}
@@ -185,10 +178,13 @@ p{font-size: 16px; font-family: Monospace;}
 h2{font-family: Lobster; Monospace;}
 .smaller-image{width: 100px;}
 &lt;/style&gt;</code></p>
-<p><code>&lt;img class="smaller-image" src="https://bit.ly/fcc-relaxing-cat" alt="Pretty Kitty."&gt;</code></p>
+
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+
+<p><code>&lt;img class="smaller-image" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
+
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
-<p><code>&lt;p&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+<p><code>&lt;p class = "red-text"&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 
