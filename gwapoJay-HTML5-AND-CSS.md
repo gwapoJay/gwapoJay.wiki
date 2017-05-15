@@ -152,24 +152,12 @@ Add Images to your Website
 <p class="wrappable">You can add images to your website by using the <code>img</code> element, and point to a specific image's URL using the <code>src</code> attribute.</p><p class="wrappable">An example of this would be:</p><p class="wrappable"><code>&lt;img src="https://www.your-image-source.com/your-image.jpg"&gt;</code></p><p class="wrappable">All <code>img</code> elements <strong>must</strong> have an <code>alt</code> attribute. The text inside an <code>alt</code> attribute is used for screen readers to improve accessibility and is displayed if the image fails to load.</p><p class="wrappable">Lets add an <code>alt</code> attribute to our <code>img</code> example above:</p><p class="wrappable"><code>&lt;img src="https://www.your-image-source.com/your-image.jpg" alt="Author standing on a beach with two thumbs up. "&gt;</code></p><p class="wrappable">Note that in most cases, <code>img</code> elements are self-closing.</p><p class="wrappable">Try it with this image:</p><p class="wrappable"><code>https://bit.ly/fcc-relaxing-cat</code>
 <p>Answer</p>
 <p><code>&lt;img src="https://bit.ly/fcc-relaxing-cat.jpg" alt="Relaxing Cat"&gt;</code></p>
-
 <p><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
-
-<p><code>&lt;style>
-  .red-text {
-    color: red;
-  }
-
-  h2 {
-    font-family: Lobster, Monospace;
-  }
-
-  p {
-    font-size: 16px;
-    font-family: Monospace;
-  }
-</style&gt;</code></p>
-
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+p{font-size: 16px; font-family: Monospace;}
+h2{font-family: Lobster; Monospace;}
+&lt;/style&gt;</code></p>
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
 <p><code>&lt;p class = "red-text"&gt;Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
