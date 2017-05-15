@@ -112,7 +112,7 @@ Set the Font Family of an Element
 <p>Answer</p>
 <p><code>&lt;style&gt; 
 .red-text {color: red;}
-p{font-size: 16px; font-family: Monospace}
+p{font-family: Monospace}
 &lt;/style&gt;</code></p>
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 <p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
