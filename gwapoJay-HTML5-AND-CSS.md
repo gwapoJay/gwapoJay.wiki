@@ -252,10 +252,10 @@ Link to External Pages with Anchor Elements
 <p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
 <p><code>&lt;style&gt; 
 .red-text {color: red;}
-p{font-size: 16px; font-family: Monospace;}
 h2{font-family: Lobster; Monospace;}
-.smaller-image{width: 100px;}
+p{font-size: 16px; font-family: Monospace;}
 .thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 50%;}
+.smaller-image{width: 100px;}
 &lt;/style&gt;</code></p>
 
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
@@ -272,6 +272,28 @@ h2{font-family: Lobster; Monospace;}
 Nest an Anchor Element within a Paragraph 
 <p class="wrappable">Again, here's a diagram of an <code>a</code> element for your reference:</p><p class="wrappable"><a href="//i.imgur.com/hviuZwe.png" data-lightbox="img-enlarge"><img class="img-responsive" title="Click to enlarge" alt="a diagram of how anchor tags are composed with the same text as on the following line" src="//i.imgur.com/hviuZwe.png"></a></p><p class="wrappable">Here's an example:</p><p class="wrappable"><code>&lt;p&gt;Here's a &lt;a href="https://freecodecamp.com"&gt; link to Free Code Camp&lt;/a&gt; for you to follow.&lt;/p&gt;</code></p><p class="wrappable"><code>Nesting</code> just means putting one element inside of another element.</p><p class="wrappable">Now nest your existing <code>a</code> element within a new <code>p</code> element (just after the existing <code>h2</code> element) so that the surrounding paragraph says "View more cat photos", but where only "cat photos" is a link, and the rest of the text is plain text.</p>
 <p>Answer</p>
+
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+h2{font-family: Lobster; Monospace;}
+p{font-size: 16px; font-family: Monospace;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 50%;}
+.smaller-image{width: 100px;}
+&lt;/style&gt;</code></p>
+
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+
+<p><code>&lt;p><a href="http://www.freecatphotoapp.com">cat photos</a> View More </p&gt;</code></p>
+
+<p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
+
+<p><code>&lt;p>here is a link to &lt;a href="http://freecatphotoapp.com"&gt;"cat photos"&lt;/a&gt;&lt;/p&gt;</code></p>
+
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p class = "red-text";Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+
+
 
 
 <h2>23.
