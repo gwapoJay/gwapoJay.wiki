@@ -400,24 +400,9 @@ p{font-size: 16px; font-family: Monospace;}
 &lt;/style&gt;</code></p>
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 
-<p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
+<p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt;&lt;/p&gt;</code></p>
 
-<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
-
-<p><code>&lt;p>Things cats love:</p&gt;</code></p>
-<p><code>&lt;ul&gt;</code></p>
-  <p><code>&lt;li>cat nip</li&gt;</code></p>
-  <p><code>&lt;li>laser pointers</li&gt;</code></p>
-  <p><code>&lt;p><code>&lt;li>lasagna</li&gt;</code></p>
-<p><code>&lt;p><code>&lt;/ul&gt;</code></p>
-
-<p><code>&lt;p>Top 3 things cats hate:</p&gt;</code></p>
-<p><code>&lt;ol&gt;</code></p>
-  <p><code>&lt;li>Dog</li&gt;</code></p>
-  <p><code>&lt;li>Big Dog</li&gt;</code></p>
-  <p><code>&lt;li>Bigger Dog</li&gt;</code></p> 
-<p><code>&lt;/ol&gt;</code></p>
-
+<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"/a&gt;</code></p>
 
 
 <h2>27.
