@@ -311,12 +311,12 @@ p{font-size: 16px; font-family: Monospace;}
 
 <p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
 
-<p><code>&lt;p>Click here for <a href="#">cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
-<p>Click here for <a href="#">cat photos</a>.</p>
-
+<p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
 
 <p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
 
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p class = "red-text";Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
 
 
 
