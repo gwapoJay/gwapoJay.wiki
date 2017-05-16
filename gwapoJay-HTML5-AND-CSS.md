@@ -405,11 +405,18 @@ p{font-size: 16px; font-family: Monospace;}
 <p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"/a&gt;</code></p>
 
 <p><code>&lt;p>Things cats love:&lt;/p&gt;</code></p>
-<ul>
-  <li>cat nip</li>
-  <li>laser pointers</li>
-  <li>lasagna</li>
-</ul>
+<p><code>&lt;ul&gt;</code></p>
+  <p><code>&lt;li>cat nip&lt;/li&gt;</code></p>
+  <p><code>&lt;li>laser pointers&lt;/li&gt;</code></p>
+  <p><code>&lt;li>lasagna&lt;/li&gt;</code></p>
+<p><code>&lt;/ul&gt;</code></p>
+
+<p>Top 3 things cats hate:</p>
+<ol>
+  <li>Dog</li>
+  <li>Big Dog</li>
+  <li>Bigger Dog</li> 
+</ol>
 
 
 <h2>27.
