@@ -402,7 +402,7 @@ p{font-size: 16px; font-family: Monospace;}
 
 <p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt;&lt;/p&gt;</code></p>
 
-<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"/a&gt;</code></p>
+<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"&lt;/a&gt;</code></p>
 
 <p><code>&lt;p>Things cats love:&lt;/p&gt;</code></p>
 <p><code>&lt;ul&gt;</code></p>
@@ -411,11 +411,11 @@ p{font-size: 16px; font-family: Monospace;}
   <p><code>&lt;li>lasagna&lt;/li&gt;</code></p>
 <p><code>&lt;/ul&gt;</code></p>
 
-<p><code>&lt;p>Top 3 things cats hate:</p&gt;</code></p>
+<p><code>&lt;p>Top 3 things cats hate:&lt;/p&gt;</code></p>
 <p><code>&lt;ol&gt;</code></p>
-  <p><code>&lt;li>Dog</li&gt;</code></p>
-  <p><code>&lt;li>Big Dog</li&gt;</code></p>
-  <p><code>&lt;li>Bigger Dog</li&gt;</code></p> 
+  <p><code>&lt;li>Dog&lt;/li&gt;</code></p>
+  <p><code>&lt;li>Big Dog&lt;/li&gt;</code></p>
+  <p><code>&lt;li>Bigger Dog&lt;/li&gt;</code></p> 
 <p><code>&lt;/ol&gt;</code></p>
 
 
