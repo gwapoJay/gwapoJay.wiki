@@ -322,10 +322,29 @@ p{font-size: 16px; font-family: Monospace;}
 
 
 <h2>24.
-JayJay 
-<p class="wrappable">
+Turn an Image into a Link
+<p class="wrappable">You can make elements into links by nesting them within an <code>a</code> element.</p><p class="wrappable">Nest your image within an <code>a</code> element. Here's an example:</p><p class="wrappable"><code>&lt;a href="#"&gt;&lt;img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera. "&gt;&lt;/a&gt;</code></p><p class="wrappable">Remember to use <code>#</code> as your <code>a</code> element's <code>href</code> property in order to turn it into a dead link.</p><p class="wrappable">Place the existing image element within an anchor element.</p><p class="wrappable">Once you've done this, hover over your image with your cursor. Your cursor's normal pointer should become the link clicking pointer. The photo is now a link.</p>
 
 <p>Answer</p>
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+h2{font-family: Lobster; Monospace;}
+p{font-size: 16px; font-family: Monospace;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 50%;}
+.smaller-image{width: 100px;}
+&lt;/style&gt;</code></p>
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+
+<p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
+
+<p><code>&lt;a href="#"&gt;</code></p>
+
+<p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
+
+<p><code>&lt;p class = "red-text"&gt;Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.&lt;/p&gt;</code></p>
+<p><code>&lt;p class = "red-text";Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.&lt;/p&gt;</code></p>
+
 
 
 <h2>25.
