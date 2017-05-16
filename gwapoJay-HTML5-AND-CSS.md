@@ -411,12 +411,12 @@ p{font-size: 16px; font-family: Monospace;}
   <p><code>&lt;li>lasagna&lt;/li&gt;</code></p>
 <p><code>&lt;/ul&gt;</code></p>
 
-<p>Top 3 things cats hate:</p>
-<ol>
-  <li>Dog</li>
-  <li>Big Dog</li>
-  <li>Bigger Dog</li> 
-</ol>
+<p><code>&lt;p>Top 3 things cats hate:</p&gt;</code></p>
+<p><code>&lt;ol&gt;</code></p>
+  <p><code>&lt;li>Dog</li&gt;</code></p>
+  <p><code>&lt;li>Big Dog</li&gt;</code></p>
+  <p><code>&lt;li>Bigger Dog</li&gt;</code></p> 
+<p><code>&lt;/ol&gt;</code></p>
 
 
 <h2>27.
