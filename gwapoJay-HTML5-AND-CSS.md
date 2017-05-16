@@ -412,7 +412,6 @@ p{font-size: 16px; font-family: Monospace;}
 <p><code>&lt;p><code>&lt;/ul&gt;</code></p>
 
 <p><code>&lt;p>Top 3 things cats hate:</p&gt;</code></p>
-
 <p><code>&lt;ol&gt;</code></p>
   <p><code>&lt;li>Dog</li&gt;</code></p>
   <p><code>&lt;li>Big Dog</li&gt;</code></p>
