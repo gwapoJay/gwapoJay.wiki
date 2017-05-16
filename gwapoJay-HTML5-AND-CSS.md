@@ -402,7 +402,14 @@ p{font-size: 16px; font-family: Monospace;}
 
 <p><code>&lt;p&gt;Click here for &lt;a href="#"&gt;cat photos&lt;/a&gt;&lt;/p&gt;</code></p>
 
-<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"/a&gt;</code></p>
+<p><code>&lt;a href="#"&gt;&lt;img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back."src="https://bit.ly/fcc-relaxing-cat"/a&gt;</code></p>
+
+<p><code>&lt;p>Things cats love:&lt;/p&gt;</code></p>
+<ul>
+  <li>cat nip</li>
+  <li>laser pointers</li>
+  <li>lasagna</li>
+</ul>
 
 
 <h2>27.
