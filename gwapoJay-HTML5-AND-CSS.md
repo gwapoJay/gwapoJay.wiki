@@ -297,10 +297,28 @@ p{font-size: 16px; font-family: Monospace;}
 
 
 <h2>23.
-JayJay 
-<p class="wrappable">
-
+Make Dead Links using the Hash Symbol
+<p class="wrappable">Sometimes you want to add <code>a</code> elements to your website before you know where they will link.</p><p class="wrappable">This is also handy when you're changing the behavior of a link using <code>jQuery</code>, which we'll learn about later.</p><p class="wrappable">Replace the value of your <code>a</code> element's <code>href</code> attribute with a <code>#</code>, also known as a hash symbol, to turn it into a dead link.</p>
 <p>Answer</p>
+<p class="wrappable"><code>&lt;link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css"&gt;</code></p>
+<p><code>&lt;style&gt; 
+.red-text {color: red;}
+h2{font-family: Lobster; Monospace;}
+p{font-size: 16px; font-family: Monospace;}
+.thick-green-border{border-color: green; border-width: 10px; border-style: solid; border-radius: 50%;}
+.smaller-image{width: 100px;}
+&lt;/style&gt;</code></p>
+
+<p><code>&lt;h2 class = "red-text"&gt;CatPhotoApp&lt;/h2&gt;</code></p>
+
+<p><code>&lt;p>Click here for <a href="#">cat photos&lt;/a&gt; View More &lt;/p&gt;</code></p>
+<p>Click here for <a href="#">cat photos</a>.</p>
+
+
+<p><code>&lt;img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back."&gt;</code></p>
+
+
+
 
 
 <h2>24.
